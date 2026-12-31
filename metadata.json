@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
-  "requestFramePermissions": [],
+  "name": "महापारेषण सुरक्षा पेट्रोलिंग",
+  "description": "महापारेषण उपकेंद्र सुरक्षा रक्षकांसाठी लाइव्ह QR स्कॅन, GPS सेल्फी, पेट्रोलिंग रूट, हजेरी व अहवाल अ‍ॅप.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
